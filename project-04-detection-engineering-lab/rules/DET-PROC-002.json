@@ -1,0 +1,9 @@
+{
+  "rule_id": "DET-PROC-002",
+  "title": "Suspicious process observed in inventory",
+  "description": "Process inventory contains names associated with offensive tooling (lab IOC list).",
+  "severity": "high",
+  "mitre_technique": "T1059",
+  "event_type": "process_observed",
+  "process_name_contains": ["mimikatz", "nc.exe", "ncat", "cobalt"]
+}

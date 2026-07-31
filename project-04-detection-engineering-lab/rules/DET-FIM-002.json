@@ -1,0 +1,9 @@
+{
+  "rule_id": "DET-FIM-002",
+  "title": "Startup persistence path write",
+  "description": "File create/modify under a Windows Startup-like path. Persistence technique commonly monitored by defenders.",
+  "severity": "high",
+  "mitre_technique": "T1547.001",
+  "event_type": "fim_created",
+  "path_contains": ["startup", "Start Menu/Programs/Startup"]
+}

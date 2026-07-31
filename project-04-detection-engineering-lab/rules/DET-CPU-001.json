@@ -1,0 +1,10 @@
+{
+  "rule_id": "DET-CPU-001",
+  "title": "Excessive CPU consumption",
+  "description": "Host CPU percent exceeded threshold. May indicate crypto-miner, runaway job, or stress test.",
+  "severity": "high",
+  "mitre_technique": "T1496",
+  "event_type": "metric",
+  "metric_name": "cpu_percent",
+  "metric_gte": 90
+}

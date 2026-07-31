@@ -1,0 +1,10 @@
+{
+  "rule_id": "DET-MEM-001",
+  "title": "High memory pressure",
+  "description": "Memory utilization exceeded threshold.",
+  "severity": "medium",
+  "mitre_technique": "T1496",
+  "event_type": "metric",
+  "metric_name": "mem_percent",
+  "metric_gte": 90
+}

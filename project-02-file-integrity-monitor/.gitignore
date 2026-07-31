@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+lab_watch/
+reports/
+logs/
+*.db
+*.log
+.DS_Store

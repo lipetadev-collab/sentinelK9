@@ -1,0 +1,11 @@
+{
+  "rule_id": "DET-FIM-001",
+  "title": "Burst of file modifications",
+  "description": "Multiple FIM modify events in a short window — possible ransomware-like encryption behaviour or mass config change.",
+  "severity": "high",
+  "mitre_technique": "T1486",
+  "event_type": "fim_modified",
+  "correlation_key": "fim_modify_burst",
+  "threshold": 5,
+  "window_seconds": 60
+}
